@@ -22,7 +22,7 @@ Your eyes need to look at the camera. Further, you're not allowed to wear sungla
 
 d.	Expression
 
-When taking a photo for visa Vietnam (Minds), you aren't permitted to strike a pose or smile. Your face should be neutral, and your body needs to be straight. Failure to follow these necessary photo orders for your visa may let your your visa request be rejected.
+When taking a [photo for visa Vietnam](https://www.minds.com/blog/view/801296616780115968), you aren't permitted to strike a pose or smile. Your face should be neutral, and your body needs to be straight. Failure to follow these necessary photo orders for your visa may let your your visa request be rejected.
 
 e.	Quantity of photos needed in application
 
@@ -52,7 +52,7 @@ To make certain you satisfy the visa photo standards, you must follow some sugge
 
 3. Remember to place a white fabric behind your baby whether your baby is laying down or sitting in a chair. This way, you may still follow their background. Additionally, you can keep the irrelevant things from this image.
 
-4. Attempt to square up your baby's face and ensure that her or his eyes open when taking a image, Vietnam visa photo ears (Kinja).
+4. Attempt to square up your baby's face and ensure that her or his eyes open when taking a image, [Vietnam visa photo ears](https://visavietnamservice.kinja.com/what-size-passport-photo-for-vietnam-visa-1822255986?rev=1516421091815).
 
 5. Examine the necessary Vietnamese visa photo size carefully and apply them to a child's pictures.
 
